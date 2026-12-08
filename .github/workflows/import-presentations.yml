@@ -1,0 +1,33 @@
+name: Import presentation PDFs
+on:
+  workflow_dispatch:
+    inputs:
+      transfers:
+        description: Temporary authorized file transfer data (never committed)
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF thumbnail renderer
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils
+      - name: Import PDFs and render covers
+        env:
+          PRESENTATION_TRANSFERS: ${{ inputs.transfers }}
+        run: python3 .github/scripts/import_presentations.py
+      - name: Rebuild static pages
+        run: python3 build.py
+      - name: Commit presentation files and updated pages
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add presentations assets/thumbnails index.html members.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add presentation PDFs and slide cover thumbnails'
+            git push
+          fi
