@@ -27,7 +27,7 @@ def shell(title, active, body):
 <meta property="og:title" content="2026 Quant Projects · Finance Club UniPi"><meta property="og:description" content="Probability, statistical learning, derivatives, risk, and fixed income. Explore our members’ presentations.">
 <meta name="theme-color" content="#102b40"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header><div class="nav-wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">FC</span><span>Finance Club UniPi<small>Quantitative Finance Department</small></span></a><nav aria-label="Main navigation">{nav}</nav></div></header>
+<header><div class="nav-wrap"><a class="brand" href="index.html"><span class="club-logo"><img src="assets/club-logo.svg" alt="Finance Club UniPi" width="260" height="112"></span><span class="brand-department">Quantitative Finance Department</span></a><nav aria-label="Main navigation">{nav}</nav></div></header>
 <main id="main">{body}</main>
 <footer><div><strong>Finance Club UniPi</strong><span>Quantitative Finance Department · 2026</span></div><p>Student presentations for educational purposes.</p><a href="https://github.com/Finance-Club-UniPi/2026-Quant-Projects">View on GitHub</a></footer>
 <script src="assets/site.js" defer></script></body></html>'''
