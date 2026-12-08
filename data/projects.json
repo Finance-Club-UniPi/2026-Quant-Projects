@@ -1,0 +1,128 @@
+{
+  "year": 2026,
+  "members": [
+    {
+      "id": "georgios-karagiannidis",
+      "name": "Georgios Karagiannidis",
+      "placeholder": false
+    },
+    {
+      "id": "michalis",
+      "name": "Michalis [surname pending]",
+      "placeholder": true
+    },
+    {
+      "id": "alexandra-ksidi",
+      "name": "Alexandra Ksidi",
+      "placeholder": false
+    },
+    {
+      "id": "argyris",
+      "name": "Argyris [surname pending]",
+      "placeholder": true
+    },
+    {
+      "id": "kyriakos-akritidis",
+      "name": "Kyriakos Akritidis",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/kyriakos-akritidis-2255b617a"
+    },
+    {
+      "id": "presenter-lln-clt",
+      "name": "Presenter to be announced",
+      "placeholder": true
+    },
+    {
+      "id": "presenter-var",
+      "name": "Presenter to be announced",
+      "placeholder": true
+    },
+    {
+      "id": "presenter-greeks",
+      "name": "Presenter to be announced",
+      "placeholder": true
+    }
+  ],
+  "projects": [
+    {
+      "title": "Bayes’ Theorem and Conditional Probability",
+      "authorIds": [
+        "georgios-karagiannidis"
+      ],
+      "id": "bayes-theorem-and-conditional-probability",
+      "filename": "2026-bayes-theorem-and-conditional-probability.pdf"
+    },
+    {
+      "title": "Introduction to Statistical Learning",
+      "authorIds": [
+        "michalis"
+      ],
+      "id": "introduction-to-statistical-learning",
+      "filename": "2026-introduction-to-statistical-learning.pdf"
+    },
+    {
+      "title": "Linear Regression",
+      "authorIds": [
+        "michalis"
+      ],
+      "id": "linear-regression",
+      "filename": "2026-linear-regression.pdf"
+    },
+    {
+      "title": "Law of Large Numbers and Central Limit Theorem",
+      "authorIds": [
+        "presenter-lln-clt"
+      ],
+      "id": "law-of-large-numbers-and-central-limit-theorem",
+      "filename": "2026-law-of-large-numbers-and-central-limit-theorem.pdf"
+    },
+    {
+      "title": "Option Pricing with One-Step Binomial Trees",
+      "authorIds": [
+        "alexandra-ksidi"
+      ],
+      "id": "option-pricing-with-one-step-binomial-trees",
+      "filename": "2026-option-pricing-with-one-step-binomial-trees.pdf"
+    },
+    {
+      "title": "Foundations of Probability Theory",
+      "authorIds": [
+        "argyris"
+      ],
+      "id": "foundations-of-probability-theory",
+      "filename": "2026-foundations-of-probability-theory.pdf"
+    },
+    {
+      "title": "Value at Risk: Methods and Limitations",
+      "authorIds": [
+        "presenter-var"
+      ],
+      "id": "value-at-risk-methods-and-limitations",
+      "filename": "2026-value-at-risk-methods-and-limitations.pdf"
+    },
+    {
+      "title": "Yield Curve Construction: Bootstrapping and Nelson-Siegel",
+      "authorIds": [
+        "kyriakos-akritidis"
+      ],
+      "id": "yield-curve-construction-bootstrapping-and-nelson-siegel",
+      "filename": "2026-yield-curve-construction-bootstrapping-and-nelson-siegel.pdf"
+    },
+    {
+      "title": "Yield Curve Modelling: Nelson-Siegel and Svensson",
+      "authorIds": [
+        "kyriakos-akritidis"
+      ],
+      "id": "yield-curve-modelling-nelson-siegel-and-svensson",
+      "filename": "2026-yield-curve-modelling-nelson-siegel-and-svensson.pdf"
+    },
+    {
+      "title": "Financial Derivatives and Option Greeks",
+      "authorIds": [
+        "presenter-greeks"
+      ],
+      "id": "financial-derivatives-and-option-greeks",
+      "filename": "2026-financial-derivatives-and-option-greeks.pdf"
+    }
+  ]
+}
