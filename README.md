@@ -22,4 +22,3 @@ Commit the regenerated `index.html` and `members.html` with any content changes.
 
 Publish from the `main` branch and `/ (root)` in Settings → Pages.
 
-The manually triggered **Import presentation PDFs** workflow imports the initial authorized PDFs and creates their cover thumbnails. Transfer URLs are short-lived inputs, masked in logs, and never committed. It does not run on a schedule.
