@@ -28,11 +28,6 @@
       "linkedin": "https://www.linkedin.com/in/kyriakos-akritidis-2255b617a"
     },
     {
-      "id": "presenter-lln-clt",
-      "name": "Presenter to be announced",
-      "placeholder": true
-    },
-    {
       "id": "presenter-var",
       "name": "Presenter to be announced",
       "placeholder": true
@@ -67,14 +62,6 @@
       ],
       "id": "linear-regression",
       "filename": "2026-linear-regression.pdf"
-    },
-    {
-      "title": "Law of Large Numbers and Central Limit Theorem",
-      "authorIds": [
-        "presenter-lln-clt"
-      ],
-      "id": "law-of-large-numbers-and-central-limit-theorem",
-      "filename": "2026-law-of-large-numbers-and-central-limit-theorem.pdf"
     },
     {
       "title": "Option Pricing with One-Step Binomial Trees",
