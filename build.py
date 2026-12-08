@@ -54,7 +54,7 @@ cards=[]
 for m in data['members']:
     projects=[p for p in data['projects'] if m['id'] in p['authorIds']]
     initials=''.join(w[0] for w in m['name'].split()[:2]) if not m['id'].startswith('presenter-') else '?'
-    status='<span class="credit-pending">Name to be confirmed</span>' if m['placeholder'] else ''
+    status=('<p class="topic">'+e(m['role'])+'</p>' if m.get('role') else '') + ('<span class="credit-pending">Name to be confirmed</span>' if m['placeholder'] else '')
     links=''.join(f'<li><a href="index.html#{p["id"]}">{e(p["title"])}</a></li>' for p in projects)
     linkedin=f'<a class="linkedin" href="{e(m["linkedin"])}" rel="noopener noreferrer" target="_blank">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>' if m.get('linkedin') else ''
     cards.append(f'<article class="member" id="{m["id"]}"><div class="avatar" aria-hidden="true">{initials}</div><div><h2>{e(m["name"])}</h2>{status}<p class="member-label">Presentations</p><ul>{links}</ul>{linkedin}</div></article>')
