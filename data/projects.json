@@ -22,8 +22,9 @@
     },
     {
       "id": "argyris",
-      "name": "Argyris [surname pending]",
-      "placeholder": true
+      "name": "Anargyros Kontaxakis",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/anargyros-kontaxakis-49b234372/"
     },
     {
       "id": "kyriakos-akritidis",
