@@ -10,8 +10,9 @@
     },
     {
       "id": "michalis",
-      "name": "Michalis [surname pending]",
-      "placeholder": true
+      "name": "Michael Chatzistamatis",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/michael-chatzistamatis-2997ba3a2"
     },
     {
       "id": "alexandra-ksidi",
@@ -38,8 +39,9 @@
     },
     {
       "id": "presenter-greeks",
-      "name": "Presenter to be announced",
-      "placeholder": true
+      "name": "Giorgos Athanasakis",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/γιώργος-αθανασάκης-295592455"
     },
     {
       "id": "ioannis-skouloukas",

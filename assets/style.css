@@ -25,3 +25,6 @@ header{background:#fff;color:var(--nav);border-bottom:1px solid var(--line)}.nav
 @media(max-width:800px){nav{gap:18px}}
 @media(max-width:600px){nav{width:100%;flex-wrap:wrap;gap:18px;padding-bottom:12px}.theme-toggle{margin-left:auto}nav a{padding:9px 0}}
 @media print{:root[data-theme="dark"]{color-scheme:light;--ink:#172e3e;--muted:#586772;--nav:#00304b;--accent:#b80035;--line:#dce4e8;--wash:#f3f7f8}[data-theme="dark"] body,[data-theme="dark"] header{background:white;color:var(--ink)}[data-theme="dark"] .avatar{background:white;color:var(--ink)}[data-theme="dark"] .credit-pending{color:var(--muted)}.theme-toggle{display:none}}
+
+/* Compact icon-only theme control */
+.theme-toggle{width:44px;padding:8px;flex-shrink:0}

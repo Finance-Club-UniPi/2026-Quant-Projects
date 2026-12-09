@@ -28,7 +28,7 @@ def shell(title, active, body):
 <meta property="og:title" content="2026 Quant Projects · Finance Club UniPi"><meta property="og:description" content="Probability, statistical learning, derivatives, risk, and fixed income. Explore our members’ presentations.">
 <meta name="theme-color" content="#102b40"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><script src="assets/theme.js?v=1"></script><link rel="stylesheet" href="assets/style.css?v=theme-1"></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header><div class="nav-wrap"><a class="brand" href="index.html"><span class="club-logo"><img src="assets/club-logo.svg" alt="Finance Club UniPi" width="260" height="112"></span><span class="brand-department">Quantitative Finance Department</span></a><nav aria-label="Main navigation">{nav}<button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><span>Dark mode</span></button></nav></div></header>
+<header><div class="nav-wrap"><a class="brand" href="index.html"><span class="club-logo"><img src="assets/club-logo.svg" alt="Finance Club UniPi" width="260" height="112"></span><span class="brand-department">Quantitative Finance Department</span></a><nav aria-label="Main navigation">{nav}<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg></button></nav></div></header>
 <main id="main">{body}</main>
 <footer><div><strong>Finance Club UniPi</strong><span>Quantitative Finance Department · 2026</span></div><p>Student presentations for educational purposes.</p><a href="https://github.com/Finance-Club-UniPi/2026-Quant-Projects">View on GitHub</a></footer>
 <script src="assets/site.js" defer></script></body></html>'''
@@ -54,7 +54,7 @@ body=f'''<section class="intro"><p class="eyebrow">2026 PROJECT SHOWCASE</p><h1>
 cards=[]
 for m in data['members']:
     projects=[p for p in data['projects'] if m['id'] in p['authorIds']]
-    initials=''.join(w[0] for w in m['name'].split()[:2]) if not m['id'].startswith('presenter-') else '?'
+    initials=''.join(w[0] for w in m['name'].split()[:2]) if not m['name'].startswith('Presenter to be announced') else '?'
     status=('<p class="topic">'+e(m['role'])+'</p>' if m.get('role') else '') + ('<span class="credit-pending">Name to be confirmed</span>' if m['placeholder'] else '')
     links=''.join(f'<li><a href="index.html#{p["id"]}">{e(p["title"])}</a></li>' for p in projects)
     linkedin=f'<a class="linkedin" href="{e(m["linkedin"])}" rel="noopener noreferrer" target="_blank">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>' if m.get('linkedin') else ''
