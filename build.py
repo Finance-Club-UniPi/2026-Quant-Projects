@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parent
 data = json.loads((ROOT / 'data/projects.json').read_text())
 members = {m['id']: m for m in data['members']}
 details = {
+ 'principal-component-analysis': ('Statistical learning', 'Dimensionality reduction through variance maximization: covariance matrices, eigenvalues, eigenvectors, and principal components.'),
  'bayes-theorem-and-conditional-probability': ('Probability', 'Conditional probability, Bayes’ theorem, and why reversing a conditional probability can lead to the wrong conclusion.'),
  'introduction-to-statistical-learning': ('Statistical learning', 'Prediction and inference, parametric and non-parametric methods, and the relationship between flexibility and interpretability.'),
  'linear-regression': ('Statistical learning', 'An introduction to linear regression, based on Chapter 3 of An Introduction to Statistical Learning.'),

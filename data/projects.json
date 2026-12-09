@@ -38,6 +38,12 @@
       "id": "presenter-greeks",
       "name": "Presenter to be announced",
       "placeholder": true
+    },
+    {
+      "id": "ioannis-skouloukas",
+      "name": "Ioannis Skouloukas",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/ioannis-skouloukas-339758379"
     }
   ],
   "projects": [
@@ -112,6 +118,14 @@
       ],
       "id": "financial-derivatives-and-option-greeks",
       "filename": "2026-financial-derivatives-and-option-greeks.pdf"
+    },
+    {
+      "id": "principal-component-analysis",
+      "title": "Principal Component Analysis (PCA)",
+      "authorIds": [
+        "ioannis-skouloukas"
+      ],
+      "filename": "2026-principal-component-analysis.pdf"
     }
   ]
 }
