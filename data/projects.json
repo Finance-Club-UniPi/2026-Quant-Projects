@@ -16,7 +16,8 @@
     {
       "id": "alexandra-ksidi",
       "name": "Alexandra Ksidi",
-      "placeholder": false
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/αλεξάνδρα-ξύδη-4b089039b"
     },
     {
       "id": "argyris",
@@ -30,9 +31,10 @@
       "linkedin": "https://www.linkedin.com/in/kyriakos-akritidis-2255b617a"
     },
     {
-      "id": "presenter-var",
-      "name": "Presenter to be announced",
-      "placeholder": true
+      "id": "aristeidis-kyrkilis",
+      "name": "Aristeidis Kyrkilis",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/aristeidis-kyrkilis-aba636359/"
     },
     {
       "id": "presenter-greeks",
@@ -90,7 +92,7 @@
     {
       "title": "Value at Risk: Methods and Limitations",
       "authorIds": [
-        "presenter-var"
+        "aristeidis-kyrkilis"
       ],
       "id": "value-at-risk-methods-and-limitations",
       "filename": "2026-value-at-risk-methods-and-limitations.pdf"

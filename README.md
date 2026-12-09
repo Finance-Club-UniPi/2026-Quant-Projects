@@ -2,7 +2,7 @@
 
 Static project showcase for the Quantitative Finance Department of Finance Club UniPi.
 
-- **Projects**: nine presentations, topic filters, search, PDF links, and slide cover previews.
+- **Projects**: ten presentations, topic filters, search, PDF links, and slide cover previews.
 - **Members**: presenter credits and links to their work. Missing names are explicitly marked as placeholders.
 
 ## Update the content
