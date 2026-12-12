@@ -7,6 +7,9 @@ ROOT = Path(__file__).resolve().parent
 data = json.loads((ROOT / 'data/projects.json').read_text())
 members = {m['id']: m for m in data['members']}
 details = {
+ 'discrete-probability-distributions': ('Probability', 'Discrete random variables, probability mass functions, expected value, standard deviation, and binomial and negative binomial distributions.'),
+ 'credit-risk': ('Risk management', 'Borrower credit assessment and default prediction using logistic regression and decision trees, with ROC-AUC for model evaluation.'),
+ 'introduction-to-fixed-income': ('Fixed income', 'An introduction to fixed-income securities, bond valuation, yield to maturity, Macaulay and modified duration, and key risks.'),
  'principal-component-analysis': ('Statistical learning', 'Dimensionality reduction through variance maximization: covariance matrices, eigenvalues, eigenvectors, and principal components.'),
  'bayes-theorem-and-conditional-probability': ('Probability', 'Conditional probability, Bayes’ theorem, and why reversing a conditional probability can lead to the wrong conclusion.'),
  'introduction-to-statistical-learning': ('Statistical learning', 'Prediction and inference, parametric and non-parametric methods, and the relationship between flexibility and interpretability.'),

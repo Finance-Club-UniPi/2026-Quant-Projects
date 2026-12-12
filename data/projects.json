@@ -49,6 +49,12 @@
       "name": "Ioannis Skouloukas",
       "placeholder": false,
       "linkedin": "https://www.linkedin.com/in/ioannis-skouloukas-339758379"
+    },
+    {
+      "id": "aggelos-antonopoulos",
+      "name": "Aggelos Antonopoulos",
+      "placeholder": false,
+      "linkedin": "https://www.linkedin.com/in/aggelos-antonopoulos-b14307298/"
     }
   ],
   "projects": [
@@ -131,6 +137,30 @@
         "ioannis-skouloukas"
       ],
       "filename": "2026-principal-component-analysis.pdf"
+    },
+    {
+      "id": "discrete-probability-distributions",
+      "title": "Discrete Probability Distributions",
+      "authorIds": [
+        "argyris"
+      ],
+      "filename": "2026-discrete-probability-distributions.pdf"
+    },
+    {
+      "id": "credit-risk",
+      "title": "Credit Risk",
+      "authorIds": [
+        "aristeidis-kyrkilis"
+      ],
+      "filename": "2026-credit-risk.pdf"
+    },
+    {
+      "id": "introduction-to-fixed-income",
+      "title": "Introduction to Fixed Income",
+      "authorIds": [
+        "aggelos-antonopoulos"
+      ],
+      "filename": "2026-introduction-to-fixed-income.pdf"
     }
   ]
 }

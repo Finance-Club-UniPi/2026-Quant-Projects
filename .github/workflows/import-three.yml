@@ -1,0 +1,53 @@
+name: Import three approved presentations
+on:
+  workflow_dispatch:
+    inputs:
+      transfers:
+        description: Temporary authorized presentation transfers (not committed)
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils
+      - name: Import PDFs and cover thumbnails
+        env:
+          PRESENTATION_TRANSFERS: ${{ inputs.transfers }}
+        run: python3 .github/scripts/import_three.py
+      - name: Rebuild static site
+        run: python3 build.py
+      - name: Validate presentation assets
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit,unquote
+          data=json.loads(Path('data/projects.json').read_text())
+          assert len(data['projects'])==13
+          for p in data['projects']:
+              assert Path('presentations',p['filename']).is_file()
+              assert Path('assets/thumbnails',p['id']+'.png').is_file()
+          class Links(HTMLParser):
+              def handle_starttag(self,tag,attrs):
+                  for k,v in attrs:
+                      if k in ('href','src') and v:
+                          u=urlsplit(v)
+                          if not u.scheme and not u.netloc and u.path:
+                              assert Path(unquote(u.path)).is_file(),v
+          for name in ('index.html','members.html'):
+              Links().feed(Path(name).read_text())
+          print('Validated all 13 presentation files, cover images, and page links.')
+          PY
+      - name: Commit presentation files and generated pages
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add presentations assets/thumbnails index.html members.html
+          git commit -m 'Publish Credit Risk, Discrete Distributions and Introduction to Fixed Income'
+          git push
