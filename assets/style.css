@@ -8,7 +8,7 @@ header{background:#fff;color:var(--nav);border-bottom:1px solid var(--line)}.nav
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:transparent;color:var(--ink);font:inherit;font-size:.875rem;white-space:nowrap;cursor:pointer}
 .theme-toggle[hidden]{display:none}
 .theme-toggle:hover,.theme-toggle[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
-:root[data-theme="dark"]{color-scheme:dark;--ink:#e5edf3;--muted:#99b8cc;--nav:#dfebf4;--accent:#f2a3a3;--line:#334657;--wash:#1b2b39}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#e5edf3;--muted:#99b8cc;--nav:#dfebf4;--accent:#ef5350;--line:#334657;--wash:#1b2b39}
 [data-theme="dark"] body{background:#101a24}
 [data-theme="dark"] header{background:#142330;color:var(--ink)}
 [data-theme="dark"] .club-logo{background:transparent;padding:0}
@@ -18,7 +18,7 @@ header{background:#fff;color:var(--nav);border-bottom:1px solid var(--line)}.nav
 [data-theme="dark"] .filter.active{background:#004a7c;border-color:#336b8f;color:#fff}
 [data-theme="dark"] .filter:hover{border-color:var(--accent)}
 [data-theme="dark"] .placeholder-cover{background:var(--wash)}
-[data-theme="dark"] .avatar{background:#382432;color:#f2a3a3;border-color:#cc4d4d}
+[data-theme="dark"] .avatar{background:#382432;color:#ef5350;border-color:#cc4d4d}
 [data-theme="dark"] .pending-slides,[data-theme="dark"] .credit-pending{color:#c4b998}
 [data-theme="dark"] .intro-meta span+span{border-color:var(--line)}
 [data-theme="dark"] a:focus-visible,[data-theme="dark"] button:focus-visible,[data-theme="dark"] input:focus-visible{outline-color:var(--accent)}
