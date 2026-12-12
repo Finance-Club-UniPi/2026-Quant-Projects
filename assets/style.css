@@ -12,7 +12,7 @@ header{background:#fff;color:var(--nav);border-bottom:1px solid var(--line)}.nav
 [data-theme="dark"] body{background:#101a24}
 [data-theme="dark"] header{background:#142330;color:var(--ink)}
 [data-theme="dark"] .club-logo{background:transparent;padding:0}
-[data-theme="dark"] .club-logo img{filter:brightness(0) invert(1)}
+[data-theme="dark"] .club-logo img{filter:none}
 [data-theme="dark"] .search input,[data-theme="dark"] .filter{background:#162634;border-color:var(--line)}
 [data-theme="dark"] .search input::placeholder{color:var(--muted);opacity:1}
 [data-theme="dark"] .filter.active{background:#004a7c;border-color:#336b8f;color:#fff}
